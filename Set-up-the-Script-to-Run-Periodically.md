@@ -58,7 +58,6 @@ RandomizedDelaySec=90
 OnCalendar=*-*-02/1 *:*:*
 
 [Install]
-[Install]
 WantedBy=default.target
 ```
 
@@ -87,7 +86,6 @@ RestartSec=25m
 Enable the timer and activate it `systemctl --user enable --now simon.timer`
 
 To see logs, use `journalctl --user -u simon.service`
-
-To disable the timer, run `systemctl --user disable --now simon.timer`.
+Disable the timer, run `systemctl --user disable --now simon.timer`.
 
 [`systemd.unit(5)`]: https://www.freedesktop.org/software/systemd/man/systemd.unit.html
