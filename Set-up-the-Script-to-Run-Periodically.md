@@ -55,7 +55,7 @@ Description=Run simon once every two days
 [Timer]
 Persistent=true
 RandomizedDelaySec=90
-OnCalendar=*-*-02/1 *:*:*
+OnCalendar=*-*-01/2 16:00:01
 
 [Install]
 WantedBy=default.target
