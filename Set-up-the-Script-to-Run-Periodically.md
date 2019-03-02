@@ -83,6 +83,12 @@ ExecStart=%h/Downloads/simon-master/simon.sh -ac \
 Restart=on-failure
 RestartSec=25m
 ```
+
+Systemd doesn't track these files and you have to reload the daemon in order
+to apply your new units: `systemctl --user daemon-reload`. Reloading is also
+required if you changed anything in the files and want to use updated
+units.
+
 Enable the timer and activate it `systemctl --user enable --now simon.timer`.
 
 To see logs, use `journalctl --user -u simon.service`.
